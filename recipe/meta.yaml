@@ -3,7 +3,7 @@
 
 package:
   name: r-rnanoflann
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 46fcf84c640f8fb71d8fa397b6c441af95b6a0dadc168ecac214074b8ef57211
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
